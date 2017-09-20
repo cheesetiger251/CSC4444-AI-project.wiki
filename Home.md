@@ -15,4 +15,3 @@ Welcome to the CSC4444-AI-project wiki!
 |...                   |...                 |                              |
 |...                   |...                 |                              |
 
-*Not a part of the class. Outside source.
