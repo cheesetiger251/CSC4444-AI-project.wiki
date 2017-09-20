@@ -8,9 +8,11 @@ Welcome to the CSC4444-AI-project wiki!
 |----------------------|:-------------------|:-----------------------------|
 |Mitchell Aucoin       |mightyadamyoung	    |                              |
 |Steven Bernard	       |Cut2TheChase	    |                              |
-|Sweta Ghimire	       |	            |                              |
+|Sweta Ghimire	       |...                 |                              |
 |Michael Marchese      |cheesetiger251	    |                              |
-|.                     |.         	    |                              |
-|.                     |.                   |                              |
+|...                   |...       	    |                              |
+|...                   |...                 |                              |
+|...                   |...                 |                              |
+|...                   |...                 |                              |
 
 *Not a part of the class. Outside source.
