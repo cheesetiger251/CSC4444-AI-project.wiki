@@ -1,0 +1,3 @@
+Topic: Neural networks utilizing genetic algorithms.
+
+The project focuses on the creation of an Artificial neural network.  The Artificial neural network seeks to complete a level of a simple video game.  The group decided that Mega Man released in 1987 would be the simple video game of choice for implementing and testing the neural network.  The goal is for the neural network to utilize genetic algorithms in an attempt to systematically increase it's score.  
