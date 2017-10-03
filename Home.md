@@ -12,6 +12,6 @@ Welcome to the CSC4444-AI-project wiki!
 |Michael Marchese      |cheesetiger251	    |                              |
 |Sarah Sicard          |ssicard       	    |                              |
 |Peyton Leathem        |Temeraria           |                              |
-|...                   |...                 |                              |
+|Aliza  Bista          |alliza              |                              |
 |...                   |...                 |                              |
 
